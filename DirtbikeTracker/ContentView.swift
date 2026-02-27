@@ -1,24 +1,13 @@
-//
-//  ContentView.swift
-//  DirtbikeTracker
-//
-//  Created by Zackary Brown on 2/26/26.
-//
-
 import SwiftUI
+import SwiftData
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        GarageView()
     }
 }
 
 #Preview {
-    ContentView()
+    GarageView()
+        .modelContainer(DataContainer.shared)
 }
